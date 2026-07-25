@@ -1,0 +1,4 @@
+Check,Result,Action Taken
+Duplicate Rows,No duplicate values found,No action needed
+Missing Values,No blank cells found,No action needed
+Date Format,All dates are valid and consistent,No action needed
